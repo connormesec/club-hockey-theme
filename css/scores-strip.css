@@ -1,0 +1,167 @@
+/* ==============================================
+   Scores Strip
+   ============================================== */
+.ch-scores-strip {
+  background: var(--surface-raised);
+  border-bottom: 1px solid var(--border);
+}
+
+.ch-scores-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: stretch;
+}
+
+/* Empty state */
+.ch-scores-empty {
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+/* Score item */
+.ch-score-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 20px;
+  border-right: 1px solid var(--border);
+  flex: 1 1 0%;
+  min-width: 0;
+}
+
+.ch-score-item:first-child {
+  padding-left: 0;
+}
+
+.ch-score-item:last-child {
+  border-right: none;
+}
+
+/* Date */
+.ch-score-date {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  flex-shrink: 0;
+}
+
+/* Matchup */
+.ch-score-matchup {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ch-score-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Team logos — inline in score rows */
+.ch-score-logo {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Team logos — next to upcoming game text */
+.ch-score-logo-upcoming {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.ch-score-team {
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.ch-score-pts {
+  min-width: 14px;
+  text-align: right;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.ch-score-row.won .ch-score-team {
+  color: #fff;
+}
+
+.ch-score-row.won .ch-score-pts {
+  color: var(--secondary);
+}
+
+.ch-score-row.lost .ch-score-team,
+.ch-score-row.lost .ch-score-pts {
+  color: var(--text-faint);
+}
+
+/* Status tag */
+.ch-score-tag {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-faint);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ch-score-tag-next {
+  color: var(--secondary);
+  background: rgba(255, 204, 51, 0.1);
+  padding: 2px 7px;
+  border-radius: 3px;
+}
+
+/* Upcoming game */
+.ch-score-upcoming {
+  min-width: 0;
+}
+
+.ch-score-upcoming-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ch-score-upcoming-detail {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

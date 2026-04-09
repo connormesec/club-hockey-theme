@@ -1,0 +1,42 @@
+/*
+Theme Name: Club Hockey - Divi Child
+Theme URI: https://github.com/connormesec/club-hockey-theme
+Template: Divi
+Author: Connor Mesec
+Author URI: https://github.com/connormesec
+Description: Dark-themed Divi child theme for collegiate club hockey teams. Integrates with Puck Press for roster, schedule, stats, and news.
+Version: 1.0.0
+
+*/
+
+/* ==============================================
+   Global Variables
+   ============================================== */
+:root {
+  --content-width: 100%;
+  --content-max-width: 1280px;
+
+  /* Team colors — customize these for your team */
+  --primary:        #2a2d32;
+  --primary-dark:   #1a1c20;
+  --secondary:      #ffffff;
+  --on-primary:     #ffffff;
+  --on-secondary:   #111214;
+
+  /* Surfaces */
+  --bg:             #111214;
+  --surface:        #1c1e22;
+  --surface-raised: #242629;
+  --bg-drop:        #16181b;
+  --border:         rgba(255, 255, 255, 0.08);
+
+  /* Text */
+  --text:           #f0f0f0;
+  --text-muted:     #888;
+  --text-faint:     #555;
+}
+
+/*
+ * All styles are loaded from css/ via wp_enqueue_style in inc/enqueue.php.
+ * See CLAUDE.md or README.md for the full list.
+ */
