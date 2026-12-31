@@ -88,3 +88,11 @@ All custom PHP functions use the `ch_` prefix. CSS classes use `ch-` prefix.
 3. Create a WordPress menu named **"Main Nav"**
 4. Install and configure Puck Press with your team's data
 5. Flush permalinks: **Settings → Permalinks → Save**
+
+## Ownership and where this runs
+
+- **Owner:** Connor Mesec. This repo on GitHub is the single source of truth. Work from a clone of `connormesec/club-hockey-theme`, not from a copy on one computer.
+- **System map:** SYSTEMS.md (kept privately, not in this public repo) says which repo or AWS service owns each part of the hockey sites. Check it before changing code that talks to another service.
+- **Live sites:** all client sites run on one Hostinger hosting account. See the Sites tab of the Website Clients sheet for the list.
+- **Approval rule:** never change a live website, publish a release, push a tag or merge to `main` without Connor's yes. Open a pull request instead.
+- **Secrets:** this repo is public. Never commit keys, passwords, tokens or `.env` files. API keys live in WordPress options on each site or in AWS, never in code.
